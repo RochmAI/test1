@@ -1,0 +1,273 @@
+{
+  "Index": {
+    "title": "Daj się znaleźć. Zdobądź pracę.",
+    "subtitle": "Naitez odwraca poszukiwanie pracy. Zbuduj deterministyczny profil umiejętności i pozwól firmom rywalizować o Ciebie. Bez ogłoszeń. Bez aplikacji. Po prostu dopasowania.",
+    "buildProfile": "Stwórz Profil",
+    "howItWorks": "Zobacz Jak To Działa",
+    "Hero": {
+      "systemActive": "SYS.AKTYWNY // H-001",
+      "algorithm": "NAITEZ // ALGORYTM DETERMINISTYCZNY V1.0.4",
+      "scroll": "Przewiń"
+    },
+    "ForTalent": {
+      "eyebrow": "Dla Talentu",
+      "title1": "Twoje Umiejętności.",
+      "title2": "Twoje Warunki.",
+      "subtitle": "Przejmij kontrolę nad swoją karierą. Zbuduj anonimowy profil i pozwól firmom przedstawić Ci najlepsze oferty bezpośrednio.",
+      "button": "Stwórz Darmowy Profil",
+      "caption": "Widok_Kandydata // 01",
+      "benefits": [
+        "Anonimowe profile do momentu akceptacji zaproszenia",
+        "Dopasowanie na podstawie umiejętności - bez CV i listów",
+        "Firmy wysyłają Ci zaproszenia na rozmowy",
+        "Podane z góry wynagrodzenie i udziały",
+        "Brak listów motywacyjnych i zadań domowych",
+        "Bezpośredni dostęp do managerów i założycieli",
+        "Weryfikacja KYC buduje zaufanie i odblokowuje funkcje",
+        "Śledzenie kompletności profilu pokazuje Twój postęp",
+        "Blokuj firmy, od których nie chcesz otrzymywać wiadomości",
+        "Udostępniaj swój profil publiczny gdziekolwiek chcesz"
+      ]
+    },
+    "ForCompanies": {
+      "eyebrow": "Dla Firm",
+      "title1": "Elitarny Talent.",
+      "title2": "Zero Szumu.",
+      "subtitle": "Skończ z defensywną rekrutacją. Uzyskaj dostęp do wstępnie zweryfikowanej puli czołowych specjalistów. Bez aplikacji — tylko wartościowe zaproszenia.",
+      "button": "Zatrudnij Najlepszych",
+      "caption": "Panel_Firmowy // S-99",
+      "benefits": [
+        "Bezpośredni dostęp do zweryfikowanych profesjonalistów",
+        "Deterministyczne dopasowanie umiejętności (bez słów kluczowych)",
+        "Dotrzyj do aktywnych talentów, którzy nie aplikują nigdzie indziej",
+        "Oszczędź 80% czasu na selekcji kandydatów",
+        "Zintegrowany KYC dla wiarygodnej tożsamości",
+        "Płać za zaproszenie/ogłoszenie - bez subskrypcji",
+        "Zaawansowane filtrowanie po konkretnych umiejętnościach",
+        "Protokół bezpośredniej komunikacji z kandydatem",
+        "Integracja automatycznego planowania rozmów",
+        "Szczegółowe raporty benchmarkingu umiejętności"
+      ]
+    },
+    "ForFounders": {
+      "eyebrow": "Dla Założycieli",
+      "title1": "Znajdź Brakujący",
+      "title2": "Element.",
+      "subtitle": "Budujesz startup? Połącz się ze zweryfikowanymi współzałożycielami, którzy podzielają Twoją wizję. Nawiązuj kontakty wyłącznie w oparciu o zgodność umiejętności i ambicji.",
+      "button": "Dołącz do Przestrzeni Założycieli",
+      "caption": "Panel_Założyciela // F-01",
+      "benefits": [
+        "Ekskluzywna sieć kontaktów dla założycieli zweryfikowanych przez KYC",
+        "Deterministyczne dopasowanie technicznych i biznesowych co-founderów",
+        "Publikuj ustrukturyzowane ogłoszenia na podstawie umiejętności",
+        "Filtruj kandydatów według precyzyjnych możliwości",
+        "Bezpośredni kontakt z potencjalnymi partnerami technicznymi",
+        "Żadnego szumu - tylko zweryfikowani budowniczowie startupów"
+      ]
+    },
+    "HowItWorks": {
+      "eyebrow": "Protokół",
+      "title": "Jak to Działa",
+      "step1Title": "Deterministyczny Profil",
+      "step1Text": "Specjaliści definiują swoje umiejętności z absolutną precyzją. Żadnych CV, tylko zweryfikowane możliwości i oczekiwania.",
+      "step2Title": "Anonimowe Odkrywanie",
+      "step2Text": "Firmy przeszukują ukrytą pulę talentów. Tożsamości pozostają prywatne do momentu obustronnej akceptacji zaproszenia.",
+      "step3Title": "Wzajemne Dopasowanie",
+      "step3Text": "Otrzymaj bezpośrednią propozycję z wynagrodzeniem i udziałami z góry. Żadnych gierek. Po prostu rozmowa."
+    },
+    "KycTrust": {
+      "eyebrow": "Warstwa Zaufania",
+      "title": "Zweryfikowany Talent (KYC).",
+      "subtitle": "Bezpieczeństwo i niezawodność są częścią naszej architektury. Wbudowana weryfikacja tożsamości zapewnia, że każde dopasowanie dotyczy realnych profesjonalistów.",
+      "feature1Title": "Weryfikacja Tożsamości",
+      "feature1Text": "Biometryczna i dokumentowa weryfikacja KYC dla wszystkich.",
+      "feature2Title": "Dowód Umiejętności",
+      "feature2Text": "Deterministyczny dowód możliwości zawodowych.",
+      "feature3Title": "Bezpieczne Dopasowanie",
+      "feature3Text": "Zaszyfrowane kanały komunikacji i priorytet prywatności."
+    },
+    "ProfileCompleteness": {
+      "eyebrow": "Optymalizacja",
+      "title": "Uzupełnij Profil. Odblokuj Przyszłość.",
+      "subtitle": "Nasz algorytm priorytetyzuje profile o wysokim stopniu ukończenia. Zbuduj szczegółową mapę swojej wiedzy, aby pojawiać się częściej w wynikach wyszukiwania.",
+      "statLabel": "dopasowań",
+      "step1": "Podstawy",
+      "step2": "Umiejętności",
+      "step3": "Historia",
+      "step4": "Weryfikacja"
+    },
+    "Manifesto": {
+      "thesisLabel": "Rdzeń Tezy",
+      "title": "Wierzymy, że tradycyjny model rekrutacji jest zepsuty.\nCzas na podejście deterministyczne.",
+      "subtitle": "Nasza platforma odwraca dynamikę. To firmy aplikują do talentów, nie odwrotnie. Ukrywając tożsamość i skupiając się wyłącznie na umiejętnościach i dopasowaniu algorytmicznym, niszczymy uprzedzenia i maksymalizujemy wydajność.",
+      "caption": "Dokument // M-001"
+    },
+    "Stats": {
+      "verifiedTalent": "Zweryfikowane Profile Talentu",
+      "hiringCompanies": "Zatrudniające Firmy",
+      "responseRate": "Wskaźnik Odpowiedzi na Zaproszenia"
+    },
+    "SocialProof": {
+      "eyebrow": "Zaufali Nam Liderzy Branży",
+      "title1": "Nowy Standard",
+      "title2": "w Rekrutacji.",
+      "testimonials": [
+        {
+          "quote": "Naitez całkowicie zmieniło sposób, w jaki zatrudniamy najlepszych specjalistów. Zamiast przebierać w 500 przypadkowych aplikacjach, wyszukujemy dokładnie takie umiejętności, jakich potrzebujemy, i sami proponujemy role.",
+          "author": "Sarah J.",
+          "role": "Dyrektor ds. Talentu w GlobalTech"
+        },
+        {
+          "quote": "Miałem dość pisania listów motywacyjnych. Na Naitez po prostu ustawiam swój zestaw umiejętności i minimalne wynagrodzenie. W ciągu tygodnia miałem trzy rozmowy w firmach, w których naprawdę chciałem pracować.",
+          "author": "Michael T.",
+          "role": "Starszy Kierownik Projektu"
+        },
+        {
+          "quote": "Deterministyczne dopasowanie jest niesamowite. Wiemy z góry, czy oczekiwania kandydata są zgodne z naszym budżetem, zanim ktokolwiek zmarnuje choć minutę.",
+          "author": "Elena R.",
+          "role": "Dyrektor ds. Talentu w Innovate"
+        }
+      ]
+    },
+    "BlogPreview": {
+      "eyebrow": "Wnioski",
+      "title": "Blog Naitez.",
+      "button": "Zobacz Wszystkie Wpisy",
+      "posts": [
+        { "title": "Koniec Ery Listów Motywacyjnych", "excerpt": "Dlaczego generowanie personalizowanych esejów do aplikacji o pracę to strata czasu dla obu stron." },
+        { "title": "Jak Deterministyczne Dopasowanie Zmienia Nowoczesną Rekrutację", "excerpt": "Kulisy algorytmu Naitez, który mapuje konkretne umiejętności na dokładne wymagania ról." },
+        { "title": "Transparentność Wynagrodzeń: To Nie Tylko Trend", "excerpt": "Dlaczego ukrywanie szczegółów wynagrodzenia prowadzi do mniejszej liczby kandydatów." }
+      ]
+    },
+    "CTA": {
+      "eyebrow": "SYS.INICJACJA",
+      "title1": "Gotowy na zmianę",
+      "title2": "zasad gry?",
+      "subtitle": "Dołącz do tysięcy zweryfikowanych profesjonalistów i setek innowacyjnych firm, które już budują przyszłość z Naitez.",
+      "buttonPrimary": "Stwórz Swój Profil",
+      "buttonSecondary": "Chcę Zatrudniać",
+      "loginPrompt": "Masz już konto?",
+      "Cookie": {
+        "title": "Szanujemy Twoją prywatność",
+        "description": "Używamy plików cookie, aby ulepszyć Twoje wrażenia, analizować ruch w witrynie i wspierać nasze działania marketingowe. Klikając „Akceptuj wszystko”, wyrażasz zgodę na używanie przez nas plików cookie.",
+        "decline": "Odrzuć",
+        "accept": "Akceptuj wszystko"
+      }
+    }
+  },
+  "Navigation": {
+    "talent": "Talent",
+    "companies": "Firmy",
+    "founders": "Założyciele",
+    "pricing": "Cennik",
+    "blog": "Blog",
+    "login": "Zaloguj się",
+    "getStarted": "Zacznij"
+  },
+  "Footer": {
+    "platform": "Platforma",
+    "resources": "Zasoby",
+    "language": "Język",
+    "about": "O Nas",
+    "contact": "Kontakt",
+    "privacy": "Polityka Prywatności",
+    "terms": "Regulamin",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "tagline": "Odwracamy proces rekrutacji. To firmy przychodzą do Ciebie."
+  },
+  "Newsletter": {
+    "title": "Zapisz się do newslettera",
+    "placeholder": "Wpisz swój e-mail",
+    "button": "Subskrybuj",
+    "success": "Zapisano!",
+    "thanks": "Dziękujemy za subskrypcję!",
+    "error": "Błąd zapisu. Spróbuj ponownie.",
+    "invalidEmail": "Nieprawidłowy adres e-mail"
+  },
+  "Pricing": {
+    "eyebrow": "Przejrzysty Cennik",
+    "title1": "Płać Za Ogłoszenie.",
+    "title2": "Bez Subskrypcji.",
+    "subtitle": "Prosty, przejrzysty cennik. Płać tylko wtedy, gdy publikujesz ogłoszenie o pracę lub staż. Żadnych ukrytych opłat, żadnych abonamentów.",
+    "talentTitle": "Zawsze Za Darmo",
+    "talentBadge": "Dla Talentu",
+    "talentSubtitle": "Zbuduj swój profil umiejętności, daj się odkryć firmom i otrzymuj zaproszenia na rozmowy kwalifikacyjne — bez żadnych kosztów.",
+    "talentFeature1": "Anonimowe profile do momentu Twojej akceptacji",
+    "talentFeature2": "Dopasowanie na podstawie umiejętności (bez CV)",
+    "talentFeature3": "Z góry podane wynagrodzenie i udziały",
+    "talentFeature4": "Bezpośredni dostęp do managerów",
+    "talentButton": "Stwórz Darmowy Profil",
+    "jobTitle": "Ogłoszenia o Pracę",
+    "jobPrice": "za ogłoszenie",
+    "jobSubtitle": "Jednorazowa płatność. Znajdź pracowników na pełen etat.",
+    "jobButton": "Opublikuj Ofertę",
+    "internTitle": "Ogłoszenia o Staż",
+    "internPrice": "za ogłoszenie",
+    "internSubtitle": "Jednorazowa płatność. Znajdź stażystów (50% taniej).",
+    "internButton": "Opublikuj Staż",
+    "commonFeature1": "Dopasowanie na podstawie umiejętności",
+    "commonFeature2": "Wysyłaj zaproszenia na rozmowy",
+    "commonFeature3": "Dostęp do zweryfikowanych talentów",
+    "commonFeature4": "Darmowe kredyty na start",
+    "howItWorksTitle": "Jak To Działa",
+    "howItWorksText": "Otrzymaj 3 darmowe kredyty na ogłoszenia przy rejestracji. Po ich wykorzystaniu, każde ogłoszenie wymaga prostej jednorazowej płatności przez Stripe. Żadnych subskrypcji ani cyklicznych opłat. Faktury są generowane automatycznie."
+  },
+  "Blog": {
+    "eyebrow": "Blog Naitez",
+    "title1": "Wgląd w",
+    "title2": "Przyszłość Pracy",
+    "subtitle": "Głębokie analizy protokołów rekrutacyjnych, kultury organizacyjnej i deterministycznych systemów dopasowania napędzających nową generację rekrutacji.",
+    "readTime": "czytania",
+    "NaitezHQ": "Centrala Naitez"
+  },
+  "About": {
+    "eyebrow": "O Naitez",
+    "title1": "Koniec z",
+    "title2": "Czarną Dziurą CV",
+    "subtitle": "Założony w 2025 roku, Naitez zrodził się z głębokiej frustracji tradycyjnym rynkiem pracy. Stworzyliśmy platformę, która zamienia puste słowa kluczowe na deterministyczną logikę dopasowania.",
+    "mission": "Nasza Misja",
+    "quote": "Nie chcemy, aby specjaliści pisali eseje. Chcemy, aby tworzyli wartość."
+  },
+  "Contact": {
+    "eyebrow": "Porozmawiajmy",
+    "title": "Skontaktuj się",
+    "subtitle": "Masz pytanie dotyczące platformy? Potrzebujesz pomocy w konfiguracji profilu firmy? Nasz zespół jest dostępny 24/7.",
+    "general": "Zapytania Ogólne",
+    "support": "Wsparcie",
+    "office": "Biuro",
+    "formTitle": "Wyślij Wiadomość",
+    "formName": "Imię i Nazwisko",
+    "formEmail": "E-mail",
+    "formMessage": "Wiadomość",
+    "formButton": "Wyślij Wiadomość",
+    "formSuccessTitle": "Wiadomość Wysłana!",
+    "formSuccessText": "Dziękujemy za kontakt. Odpowiemy w ciągu 24 godzin.",
+    "formAnother": "Wyślij Kolejną Wiadomość"
+  },
+  "Privacy": {
+    "eyebrow": "Prawne",
+    "title": "Polityka Prywatności",
+    "updated": "Ostatnia aktualizacja",
+    "section1Title": "1. Zbieranie Danych",
+    "section1Text1": "Zbieramy informacje, które przekazujesz nam bezpośrednio podczas zakładania konta, aktualizacji profilu, korzystania z interaktywnych funkcji platformy, aplikowania na stanowiska lub komunikacji z nami.",
+    "section1Text2": "Typy zbieranych informacji obejmują: imię i nazwisko, adres e-mail, adres korespondencyjny, doświadczenie zawodowe, wykształcenie, umiejętności oraz wszelkie inne informacje, które zdecydujesz się przekazać.",
+    "section2Title": "2. Anonimowość na Platformie",
+    "section2Text": "Jako podstawowa funkcja aplikacji Naitez, profile kandydatów są domyślnie anonimowe dla przeglądających ich firm. Twoje dane osobowe (imię, e-mail, numer telefonu, linki) pozostają ukryte do momentu, w którym wyraźnie zaakceptujesz zaproszenie na rozmowę od pracodawcy.",
+    "section3Title": "3. Jak Wykorzystujemy Informacje",
+    "section3Item1": "Zapewnienie, utrzymanie i ulepszanie naszego algorytmu dopasowania.",
+    "section3Item2": "Przetwarzanie transakcji i wysyłanie powiązanych informacji.",
+    "section3Item3": "Wysyłanie powiadomień systemowych, aktualizacji, ostrzeżeń o bezpieczeństwie.",
+    "section3Item4": "Odpowiadanie na komentarze, pytania i prośby."
+  },
+  "Terms": {
+    "eyebrow": "Prawne",
+    "title": "Regulamin Serwisu",
+    "updated": "Ostatnia aktualizacja",
+    "section1Title": "1. Akceptacja Warunków",
+    "section1Text": "Uzyskując dostęp do platformy Naitez lub korzystając z niej, zgadzasz się przestrzegać niniejszego Regulaminu oraz wszystkich obowiązujących przepisów prawa. Jeśli nie zgadzasz się z którymkolwiek z tych warunków, masz zakaz korzystania z serwisu.",
+    "section2Title": "2. Licencja Użytkowania",
+    "section2Text": "Udziela się pozwolenia na tymczasowe pobranie jednej kopii materiałów ze strony Naitez wyłącznie do osobistego, niekomercyjnego, przejściowego przeglądania.",
+    "section3Title": "3. Wyłączenie Odpowiedzialności",
+    "section3Text": "Materiały na stronie Naitez są dostarczane w stanie 'takim, jakim są'. Naitez nie udziela żadnych gwarancji, wyraźnych ani dorozumianych, i niniejszym zrzeka się wszelkich innych gwarancji, w tym m.in. dorozumianych gwarancji przydatności handlowej lub przydatności do określonego celu."
+  }
+}

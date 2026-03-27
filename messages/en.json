@@ -1,0 +1,273 @@
+{
+  "Index": {
+    "title": "Get Found. Get Hired.",
+    "subtitle": "Naitez reverses traditional hiring. Build a skills-based profile and get found by companies. No job listings. No applications. Just skill-based matches and invitations.",
+    "buildProfile": "Build Your Profile",
+    "howItWorks": "See How It Works",
+    "Hero": {
+      "systemActive": "SYS.ACTIVE // H-001",
+      "algorithm": "NAITEZ // DETERMINISTIC ALGORITHM V1.0.4",
+      "scroll": "Scroll"
+    },
+    "ForTalent": {
+      "eyebrow": "For Talent",
+      "title1": "Your Skills.",
+      "title2": "Your Terms.",
+      "subtitle": "Take back control of your career. Build an anonymous profile and let companies pitch their best offers directly to you.",
+      "button": "Create Free Profile",
+      "caption": "Candidate_View // 01",
+      "benefits": [
+        "Anonymous profiles until you accept an invitation",
+        "Skill-based matching - no resumes or cover letters",
+        "Companies send you interview invitations",
+        "Upfront salary and equity details",
+        "No cover letters or take-home assignments",
+        "Direct access to hiring managers and founders",
+        "KYC verification builds trust and unlocks features",
+        "Profile completeness tracking shows your progress",
+        "Block companies you don't want to hear from",
+        "Share your public profile anywhere"
+      ]
+    },
+    "ForCompanies": {
+      "eyebrow": "For Companies",
+      "title1": "Elite Talent.",
+      "title2": "Zero Noise.",
+      "subtitle": "Stop defensive hiring. Access a pre-vetted pool of top-tier professionals. No applications—just high-signal invitations to active talent.",
+      "button": "Hire Best Talent",
+      "caption": "Company_Dashboard // S-99",
+      "benefits": [
+        "Direct access to pre-vetted professionals",
+        "Deterministic skill matching (no keyword matching)",
+        "Reach active talent who aren't applying elsewhere",
+        "Save 80% time on candidate screening",
+        "Integrated KYC for reliable talent identity",
+        "Pay per invitation/listing - no subscriptions",
+        "Advanced filtering by specific industry skills",
+        "Direct-to-candidate messaging protocol",
+        "Automatic interview scheduling integration",
+        "Detailed skill benchmark reports"
+      ]
+    },
+    "ForFounders": {
+      "eyebrow": "For Founders",
+      "title1": "Find Your",
+      "title2": "Missing Piece.",
+      "subtitle": "Building a startup? Connect with verified co-founders who share your vision. Network purely on skill compatibility and ambition.",
+      "button": "Join Founder Space",
+      "caption": "Founder_Feed // F-01",
+      "benefits": [
+        "Exclusive networking for KYC-verified founders",
+        "Deterministic matching for technical and business co-founders",
+        "Publish structured search posts based on skills",
+        "Filter candidates by precise capabilities",
+        "Direct connection with potential technical partners",
+        "No noise - just verified startup builders"
+      ]
+    },
+    "HowItWorks": {
+      "eyebrow": "The Protocol",
+      "title": "How it Works",
+      "step1Title": "Deterministic Profile",
+      "step1Text": "Talent defines their skills with absolute precision. No resumes, just verified capabilities and expectations.",
+      "step2Title": "Anonymous Discovery",
+      "step2Text": "Companies search a hidden pool of talent. Identities remain private until an invitation is mutually accepted.",
+      "step3Title": "Mutual Matching",
+      "step3Text": "Receive a direct pitch with salary and equity upfront. No games. No multi-stage screening. Just conversation."
+    },
+    "KycTrust": {
+      "eyebrow": "Trust Layer",
+      "title": "KYC Verified Talent.",
+      "subtitle": "Security and reliability are part of our architecture. Built-in identity verification ensures every match is backed by real, verified professionals.",
+      "feature1Title": "Identity Verification",
+      "feature1Text": "Biometric and document-based KYC for all participants.",
+      "feature2Title": "Skill Proofing",
+      "feature2Text": "Deterministic proof of professional capabilities.",
+      "feature3Title": "Secure Matching",
+      "feature3Text": "Encrypted communication channels and privacy first."
+    },
+    "ProfileCompleteness": {
+      "eyebrow": "Optimization",
+      "title": "Complete Your Profile. Unlock Your Future.",
+      "subtitle": "Our algorithm prioritizes high-completion profiles. Build a detailed map of your expertise to surface in more company searches.",
+      "statLabel": "matches",
+      "step1": "Basics",
+      "step2": "Skills",
+      "step3": "History",
+      "step4": "Verify"
+    },
+    "Manifesto": {
+      "thesisLabel": "The Core Thesis",
+      "title": "We believe the traditional hiring model is broken.\nIt's time for a deterministic approach.",
+      "subtitle": "Our platform reverses the dynamic. Companies apply to talent, not the other way around. By hiding identities and focusing purely on skill and algorithmic match, bias is destroyed and efficiency is maximized.",
+      "caption": "Document // M-001"
+    },
+    "Stats": {
+      "verifiedTalent": "Verified Talent Profiles",
+      "hiringCompanies": "Hiring Companies",
+      "responseRate": "Interview Response Rate"
+    },
+    "SocialProof": {
+      "eyebrow": "Trusted by Industry Leaders",
+      "title1": "The New Standard",
+      "title2": "in Hiring.",
+      "testimonials": [
+        {
+          "quote": "Naitez completely flipped how we hire top talent. Instead of sorting through 500 noise applications, we search exactly the skills we need and pitch our roles directly.",
+          "author": "Sarah J.",
+          "role": "Head of Talent at GlobalTech"
+        },
+        {
+          "quote": "I was tired of writing cover letters. On Naitez, I just set my skills and my minimum salary. Within a week, I had three interviews lined up from companies I actually wanted to work for.",
+          "author": "Michael T.",
+          "role": "Senior Project Manager"
+        },
+        {
+          "quote": "The deterministic matching is incredible. We know upfront if a candidate's expectations align with our budget before anyone wastes a single minute.",
+          "author": "Elena R.",
+          "role": "Head of Talent at Innovate"
+        }
+      ]
+    },
+    "BlogPreview": {
+      "eyebrow": "Insights",
+      "title": "The Naitez Blog.",
+      "button": "View All Posts",
+      "posts": [
+        { "title": "The End of the Cover Letter Era", "excerpt": "Why generating personalized essays for job applications is a waste of time for both parties." },
+        { "title": "How Deterministic Matching Transforms Modern Hiring", "excerpt": "Behind the scenes of the Naitez algorithm that maps concrete skills to exact role requirements." },
+        { "title": "Salary Transparency: Not Just a Trend", "excerpt": "Why hiding compensation details leads to higher drop-off rates and wasted interview cycles." }
+      ]
+    },
+    "CTA": {
+      "eyebrow": "SYS.INITIATE",
+      "title1": "Ready to flip",
+      "title2": "the script?",
+      "subtitle": "Join thousands of pre-vetted professionals and hundreds of forward-thinking companies already using Naitez to build the future.",
+      "buttonPrimary": "Create Your Profile",
+      "buttonSecondary": "I'm Hiring",
+      "loginPrompt": "Already have an account?",
+      "Cookie": {
+        "title": "We respect your privacy",
+        "description": "We use cookies to improve your experience, analyze site traffic, and support our marketing efforts. By clicking \"Accept All\", you consent to our use of cookies.",
+        "decline": "Decline",
+        "accept": "Accept All"
+      }
+    }
+  },
+  "Navigation": {
+    "talent": "Talent",
+    "companies": "Companies",
+    "founders": "Founders",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "login": "Log in",
+    "getStarted": "Get Started"
+  },
+  "Footer": {
+    "platform": "Platform",
+    "resources": "Resources",
+    "language": "Language",
+    "about": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved.",
+    "tagline": "Reversing the job hunt. We bring the companies to you."
+  },
+  "Newsletter": {
+    "title": "Subscribe to our newsletter",
+    "placeholder": "Enter your email",
+    "button": "Subscribe",
+    "success": "Subscribed!",
+    "thanks": "Thanks for subscribing!",
+    "error": "Failed to subscribe. Try again.",
+    "invalidEmail": "Invalid email address"
+  },
+  "Pricing": {
+    "eyebrow": "Transparent Pricing",
+    "title1": "Pay Per Listing.",
+    "title2": "No Subscriptions.",
+    "subtitle": "Simple, transparent pricing. Pay only when you post a job or internship listing. No hidden fees, no subscriptions.",
+    "talentTitle": "Always Free",
+    "talentBadge": "For Talent",
+    "talentSubtitle": "Build your skills profile, get discovered by companies, and receive interview invitations — all at no cost.",
+    "talentFeature1": "Anonymous profiles until you accept",
+    "talentFeature2": "Skill-based matching (no resumes)",
+    "talentFeature3": "Upfront salary and equity details",
+    "talentFeature4": "Direct access to hiring managers",
+    "talentButton": "Create Free Profile",
+    "jobTitle": "Job Listings",
+    "jobPrice": "per listing",
+    "jobSubtitle": "One-time payment. Find full-time employees.",
+    "jobButton": "Post a Job",
+    "internTitle": "Internship Listings",
+    "internPrice": "per listing",
+    "internSubtitle": "One-time payment. Find interns (50% off job price).",
+    "internButton": "Post an Internship",
+    "commonFeature1": "Skill-based candidate matching",
+    "commonFeature2": "Send interview invitations",
+    "commonFeature3": "Access to pre-vetted talent",
+    "commonFeature4": "Free trial credits to start",
+    "howItWorksTitle": "How It Works",
+    "howItWorksText": "Get 3 free listing credits when you sign up. Once used, each listing requires a simple one-time payment via Stripe. No subscriptions, no recurring charges. Invoices are automatically generated and emailed."
+  },
+  "Blog": {
+    "eyebrow": "The Naitez Blog",
+    "title1": "Insights on the",
+    "title2": "Future of Work",
+    "subtitle": "Deep dives into hiring protocols, workplace culture, and the deterministic matching systems powering the next generation of recruitment.",
+    "readTime": "read",
+    "NaitezHQ": "Naitez HQ"
+  },
+  "About": {
+    "eyebrow": "About Naitez",
+    "title1": "Killing the",
+    "title2": "Resume Black Hole",
+    "subtitle": "Founded in 2025, Naitez was born out of profound frustration with the traditional hiring landscape. We engineered a platform that trades superficial keywords for deterministic matching logic.",
+    "mission": "Our Mission",
+    "quote": "We don't want talent writing essays. We want professionals creating value."
+  },
+  "Contact": {
+    "eyebrow": "Let's Talk",
+    "title": "Get In Touch",
+    "subtitle": "Have a question about the platform? Need help setting up your company profile? Our team is available 24/7 to assist you.",
+    "general": "General Inquiries",
+    "support": "Support",
+    "office": "Office",
+    "formTitle": "Send a Message",
+    "formName": "Name",
+    "formEmail": "Email",
+    "formMessage": "Message",
+    "formButton": "Send Message",
+    "formSuccessTitle": "Message Sent!",
+    "formSuccessText": "Thank you for reaching out. We will get back to you within 24 hours.",
+    "formAnother": "Send Another Message"
+  },
+  "Privacy": {
+    "eyebrow": "Legal",
+    "title": "Privacy Policy",
+    "updated": "Last Updated",
+    "section1Title": "1. Data Collection",
+    "section1Text1": "We collect information that you provide directly to us when you create an account, update your profile, use the interactive platform features, apply for a role, or communicate with us.",
+    "section1Text2": "The types of information we may collect include your name, email address, postal address, professional experience, education, skills, and any other information you choose to provide.",
+    "section2Title": "2. Anonymity in the Platform",
+    "section2Text": "As a core feature of the Naitez application, candidate profiles default to anonymous states for browsing companies. Your personally identifiable information (Name, Email, Phone Number, Links) remains hidden until you explicitly accept an interview request from an employer.",
+    "section3Title": "3. How We Use the Info",
+    "section3Item1": "Provide, maintain, and improve our deterministic matching algorithm.",
+    "section3Item2": "Process transactions and send related information.",
+    "section3Item3": "Send system notices, updates, security alerts, and administrative messages.",
+    "section3Item4": "Respond to your comments, questions, and requests."
+  },
+  "Terms": {
+    "eyebrow": "Legal",
+    "title": "Terms of Service",
+    "updated": "Last Updated",
+    "section1Title": "1. Acceptance of Terms",
+    "section1Text": "By accessing or using the Naitez platform, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using or accessing this site.",
+    "section2Title": "2. Use License",
+    "section2Text": "Permission is granted to temporarily download one copy of the materials on Naitez's website for personal, non-commercial transitory viewing only.",
+    "section3Title": "3. Disclaimer",
+    "section3Text": "The materials on Naitez's website are provided on an 'as is' basis. Naitez makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights."
+  }
+}
